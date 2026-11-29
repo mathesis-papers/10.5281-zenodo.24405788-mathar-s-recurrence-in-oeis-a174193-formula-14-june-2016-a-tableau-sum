@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "mathar-a174193-order-four-recurrence",
-  "version": 3,
-  "repository_url": "https://github.com/mathesis-papers/mathar-a174193-order-four-recurrence",
-  "site_url": "https://papers.trureturing.org/mathar-a174193-order-four-recurrence/",
   "doi": "10.5281/zenodo.24405789",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/mathar-a174193-order-four-recurrence",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/mathar-a174193-order-four-recurrence/",
   "slides": [],
-  "visualizations": []
+  "version": 3,
+  "visualizations": [],
+  "work": "mathar-a174193-order-four-recurrence"
 }
